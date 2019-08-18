@@ -1,0 +1,16 @@
+buzz	list	twice
+uncle	purity	artefact
+horse	horn	pigeon
+rigid	knock	screen
+stamp	art	clarify
+arctic	basket	jungle
+choose	pepper	popem
+syrup	banner	furnace
+cigar	source	kidney
+lend	elder	feature
+punch	brand	coyote
+clap	veteran	lumber
+hammer	south	horn
+welcome	bind	pnom
+truck	firm	hospital
+special	badge	size
