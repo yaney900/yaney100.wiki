@@ -13,6 +13,7 @@ stock	leave	dogeer
 salmon	goldn	prefer
 injufy	negative produce
 zebra	spirit	wage
-空      空       空
+OTLFV   XSEN    Z
+
 
 		
